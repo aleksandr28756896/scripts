@@ -1,8 +1,19 @@
 # scripts
 
-Lab 1-3 files for OS programming course (WSL Ubuntu).
+Lab works for the "System Programming and OS Administration" course.
+Environment: WSL 2 (Ubuntu).
 
-- `count_files.sh`: counts files, dirs and symlinks in a folder (default `/etc`).
+## Lab 1: Git and SSH setup
+Configured GitHub account, generated SSH key (`id_ed25519`), and set up global Git user name and email.
+
+![Lab 1 SSH](screenshots/lab1_ssh.png)
+
+## Lab 2: Bash script
+Created `count_files.sh` to count files, directories, and symlinks in a given folder (default is `/etc`).
 
 Run:
+```bash
 ./count_files.sh /etc
+Lab 3: GitHub repository and CI
+Initialized local Git repo, added .gitignore and README.md, pushed everything to GitHub. Also added a basic GitHub Actions workflow (syntax-check.yml) to check the script syntax with bash -n.
+
