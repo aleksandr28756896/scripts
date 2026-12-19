@@ -11,9 +11,7 @@ Configured GitHub account, generated SSH key (`id_ed25519`), and set up global G
 ## Lab 2: Bash script
 Created `count_files.sh` to count files, directories, and symlinks in a given folder (default is `/etc`).
 
-Run:
-bash
-./count_files.sh /etc
+Run: `bash ./count_files.sh /etc`
 
 ![Lab 2 Script](screenshots/lab2_script.png)
 
