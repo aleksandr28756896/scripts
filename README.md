@@ -20,4 +20,4 @@ bash
 ## Lab 3: GitHub repository and CI
 Initialized local Git repo, added `.gitignore` and `README.md`, pushed everything to GitHub. Also added a basic GitHub Actions workflow (`syntax-check.yml`) to check the script syntax with `bash -n`.
 
-![Lab 3 GitHub Actions](screenshots/lab3_github.png)
+![Lab 3 GitHub](screenshots/lab3_github.png)
