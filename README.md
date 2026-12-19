@@ -1,6 +1,6 @@
 # scripts
 
-Lab works for the "System Programming and OS Administration" course.
+SPOS labs
 Environment: WSL 2 (Ubuntu).
 
 ## Lab 1: Git and SSH setup
