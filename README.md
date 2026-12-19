@@ -19,3 +19,6 @@ Run: `bash ./count_files.sh /etc`
 Initialized local Git repo, added `.gitignore` and `README.md`, pushed everything to GitHub. Also added a basic GitHub Actions workflow (`syntax-check.yml`) to check the script syntax with `bash -n`.
 
 ![Lab 3 GitHub](screenshots/lab3_github.png)
+
+## Lab 4: RPM packaging basics
+Prepared a basic RPM spec file (`rpm-lab/count-files.spec`) for `count_files.sh` and verified its metadata with `rpmspec` in WSL 2 (Ubuntu).
