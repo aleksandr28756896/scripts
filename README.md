@@ -1,6 +1,6 @@
 # scripts
 
-SPOS labs
+SPOS labs.
 Environment: WSL 2 (Ubuntu).
 
 ## Lab 1: Git and SSH setup
