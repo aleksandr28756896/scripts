@@ -40,3 +40,9 @@ Configured a GitHub Actions workflow (`.github/workflows/build-packages.yml`) to
 Created `jenkins/master/Dockerfile`, `jenkins/agent/Dockerfile`, and `docker-compose.yml`, then started `jenkins-master` on port `8080` using `docker compose up -d` in WSL 2 (Ubuntu).
 
 ![Lab 7 Jenkins containers](screenshots/lab7_jenkins.png)
+
+## Lab 8: Jenkins Pipeline
+Added `Jenkinsfile` in the repository root and configured the `count-files-pipeline` job (`Pipeline script from SCM`, branch `*/main`). The pipeline runs script checks, builds RPM and DEB packages in Docker containers (`fedora:latest`, `ubuntu:latest`), tests installation (`oraclelinux:8`, `ubuntu:latest`), and archives artifacts.
+
+![Lab 8 Jenkins Pipeline](screenshots/lab8_pipeline.png)
+![Lab 8 Jenkins Pipeline](screenshots/lab8_artifacts.png)
