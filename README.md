@@ -24,3 +24,9 @@ Initialized local Git repo, added `.gitignore` and `README.md`, pushed everythin
 Prepared a basic RPM spec file (`rpm-lab/count-files.spec`) for `count_files.sh`, built the RPM package (`count-files-1.0-1.noarch.rpm`) in WSL 2 (Ubuntu) using `rpmbuild -ba`, and verified it with `rpm -qip` and `rpm -qlp`.
 
 ![Lab 4 RPM verification](screenshots/lab4_rpm.png)
+
+## Lab 5: DEB package
+Built a Debian package (`count-files_1.0-1_all.deb`) in WSL 2 (Ubuntu) using `dpkg-buildpackage -us -uc -b`, verified its metadata and contents with `dpkg -I` and `dpkg -c`, and tested execution and removal.
+
+![Lab 5 DEB metadata and contents](screenshots/lab5_deb_info.png)
+![Lab 5 DEB run and removal](screenshots/lab5_deb_run_remove.png)
