@@ -102,8 +102,5 @@ pipeline {
         failure {
             echo 'Build failed!'
         }
-        cleanup {
-            cleanWs()
-        }
     }
 }
