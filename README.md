@@ -30,3 +30,8 @@ Built a Debian package (`count-files_1.0-1_all.deb`) in WSL 2 (Ubuntu) using `dp
 
 ![Lab 5 DEB metadata and contents](screenshots/lab5_deb_info.png)
 ![Lab 5 DEB run and removal](screenshots/lab5_deb_run_remove.png)
+
+## Lab 6: GitHub Actions for building packages
+Configured a GitHub Actions workflow (`.github/workflows/build-packages.yml`) to automatically build `count-files` RPM and DEB packages on push to `main` and upload them as artifacts.
+
+![Lab 6 GitHub Actions](screenshots/lab6_actions.png)
