@@ -1,16 +1,29 @@
 Name:           count-files
 Version:        1.0
 Release:        1%{?dist}
-Summary:        Simple script to count files, dirs, and symlinks
+Summary:        Script to count regular files, dirs and symlinks
+
 License:        MIT
-Source0:        count_files.sh
+URL:            https://github.com/aleksandr28756896/scripts
+Source0:        %{name}-%{version}.tar.gz
+BuildArch:      noarch
+Requires:       bash
+Requires:       coreutils
+Requires:       findutils
 
 %description
-Counts files, directories, and symlinks in a target folder.
+A Bash script that counts regular files, directories and symbolic links in a given directory (/etc by default).
+
+%prep
+%setup -q
 
 %install
-mkdir -p %{buildroot}/usr/local/bin
-install -m 0755 %{SOURCE0} %{buildroot}/usr/local/bin/count_files.sh
+mkdir -p %{buildroot}%{_bindir}
+install -m 755 count_files.sh %{buildroot}%{_bindir}/count_files
 
 %files
-/usr/local/bin/count_files.sh
+%{_bindir}/count_files
+
+%changelog
+* Sun Dec 20 2026 Oleksandr <email@example.com> - 1.0-1
+- Initial package release
