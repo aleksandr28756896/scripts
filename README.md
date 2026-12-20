@@ -35,3 +35,8 @@ Built a Debian package (`count-files_1.0-1_all.deb`) in WSL 2 (Ubuntu) using `dp
 Configured a GitHub Actions workflow (`.github/workflows/build-packages.yml`) to automatically build `count-files` RPM and DEB packages on push to `main` and upload them as artifacts.
 
 ![Lab 6 GitHub Actions](screenshots/lab6_actions.png)
+
+## Lab 7: Docker environment for Jenkins
+Created `jenkins/master/Dockerfile`, `jenkins/agent/Dockerfile`, and `docker-compose.yml`, then started `jenkins-master` on port `8080` using `docker compose up -d` in WSL 2 (Ubuntu).
+
+![Lab 7 Jenkins containers](screenshots/lab7_jenkins.png)
