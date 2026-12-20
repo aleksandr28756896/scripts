@@ -1,0 +1,14 @@
+Source: count-files
+Section: utils
+Priority: optional
+Maintainer: Oleksandr <email@example.com>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.5.1
+Homepage: https://github.com/aleksandr28756896/scripts
+
+Package: count-files
+Architecture: all
+Depends: ${misc:Depends}, bash, coreutils, findutils
+Description: Script to count regular files, dirs and symlinks
+ A Bash script that counts regular files, directories and symbolic links
+ in a given directory (/etc by default).

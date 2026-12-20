@@ -1,0 +1,12 @@
+Package: count-files
+Version: 1.0-1
+Architecture: all
+Maintainer: Oleksandr <email@example.com>
+Installed-Size: 9
+Depends: bash, coreutils, findutils
+Section: utils
+Priority: optional
+Homepage: https://github.com/aleksandr28756896/scripts
+Description: Script to count regular files, dirs and symlinks
+ A Bash script that counts regular files, directories and symbolic links
+ in a given directory (/etc by default).
