@@ -20,5 +20,7 @@ Initialized local Git repo, added `.gitignore` and `README.md`, pushed everythin
 
 ![Lab 3 GitHub](screenshots/lab3_github.png)
 
-## Lab 4: RPM packaging basics
-Prepared a basic RPM spec file (`rpm-lab/count-files.spec`) for `count_files.sh` and verified its metadata with `rpmspec` in WSL 2 (Ubuntu).
+## Lab 4: RPM package
+Prepared a basic RPM spec file (`rpm-lab/count-files.spec`) for `count_files.sh`, built the RPM package (`count-files-1.0-1.noarch.rpm`) in WSL 2 (Ubuntu) using `rpmbuild -ba`, and verified it with `rpm -qip` and `rpm -qlp`.
+
+![Lab 4 RPM verification](screenshots/lab4_rpm.png)
